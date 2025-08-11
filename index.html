@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://kit.fontawesome.com/0b441be49e.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header>
+    <nav id="navbar">
+      <ul>
+        <li><a id="about-nav" class="underline" href="#about">About</a></li>
+        <li><a id="project-nav" class="underline" href="#projects">Projects</a></li>
+        <li><a id="skills-nav" class="underline" href="#skills">Skills</a></li>
+        <li><a id="contact-nav" class="underline" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section id="welcome-section">
+      <div id="welcome">
+        <h1>Hi,<span> I'm Arsh Singh</span></h1>
+      </div>
+      <p id="welcome-subhead"><span class="green"> Student</span> |<span class="blue"> Developer </span>|<span
+          class="red"> Learner</span></p> <span> Welcome to my digital space!</span>
+      <a href="#project-section"><button>View my Creations</button></a>
+    </section>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="assets/arsh.png" id="profile-pic" alt="avatar">
+      <p id="shbio">A Passionate student exploring the world of Computer Science Engineering.Currently based in Pune,
+        I'm on a journey to learn, build, and grow through hands-on projects and collaboration.</p>
+      <div class="cards" id="eddetails">
+        <h3>Education Details</h3>
+        <ul>
+          <li>
+            <h4>B.Tech in Computer Science & Engineering (Ongoing)</h4><span>Bharati Vidyapeeth's College of
+              Engineering, Pune
+            </span><span>Currently pursuing my undergraduate studies with a strong academic foundation — scored a
+              <strong>9.74 CGPA </strong>in my first year.</span>
+            <button disabled id="cgpa-button">CGPA- 9.74</button>
+          </li>
+          <li>
+            <h4>Higher Secondary Education (ISC Board)</h4><span>Lucknow Public College, Sahara States, Lucknow
+            </span><span>Graduated with <strong>88.5%</strong>, driven by curiosity and a love for learning.</span>
+            <button disabled id="score-button">Score- 88.5%</button>
+          </li>
+        </ul>
+      </div>
+      <div class="cards" id="goals">
+        <h3>My Goals</h3>
+        <p>I'm driven by the challenge of building seamless digital experiences and robust infrastructure. My goal is to
+          grow in the fields of Full Stack Development and DevOps, mastering both the art of crafting intuitive user
+          interfaces and the science of deploying scalable, efficient systems. I aspire to bridge the gap between
+          development and operations, creating solutions that are both elegant and reliable.</p>
+      </div>
+    </section>
+    <h2 id="projects">Projects</h2>
+    <section id="project-section">
+      <div class="cards" id="ultraedit">
+        <h3>UltraEdit Download Page Clone</h3>
+        <img src="assets/ultraedit.png" alt="A clone website of ultraedit">
+        <div class="para">
+          <p>As part of my HTML and CSS learning journey through CodeWithHarry's YouTube channel, I recreated the
+            UltraEdit download page to strengthen my front-end development skills. This project involved:
+          </p>
+          <ul>
+            <li>Structuring a responsive layout using semantic HTML5.</li>
+            <li>Styling components with modern CSS techniques including Flexbox and Grid.</li>
+            <li>Mimicking real-world UI elements like download buttons, language-specific sections, and navigation
+              menus.</li>
+            <li>Practicing clean code organization and design consistency.</li>
+            This assignment helped me understand the importance of layout precision and visual hierarchy in web design.
+            It's a great example of how I apply learning to practical projects.
+          </ul>
+        </div>
+        <div class="icons">
+          <i class="fa-brands fa-html5"></i>
+          <i class="fa-brands fa-css3-alt"></i>
+        </div>
+      </div>
+      <div class="cards" id="city">
+        <h3>Responsive City Skyline - freeCodeCamp Workshop Project</h3>
+        <div class="overview">
+          <h4>Overview:</h4>
+          <p>As part of a FreeCodeCamp workshop focused on responsive web design, I created a dynamic city skyline using
+            HTML and CSS. This project visually demonstrates how responsive design can enhance user experience by
+            adapting to different screen sizes.</p>
+        </div>
+        <video src="assets/respone.mp4" loop muted autoplay></video>
+        <figure id="night"><img class="cityclass" src="assets/night.png" alt="night">
+          <figcaption>
+            <b>Night View:</b> When the screen width is less than 1000px, the scene shifts to nighttime with a darker
+            sky and illuminated windows.
+          </figcaption>
+        </figure>
+        <figure id="day"><img class="cityclass" src="assets/day.png" alt="day">
+          <figcaption> <b>Day View:</b> When the screen width is greater than 1000px, the city is shown in daylight with
+            a bright sun and vibrant building colors.</figcaption>
+        </figure>
+        <div id="features">
+          <h4>Key Features: </h4>
+          <ul>
+            <li>
+              <h5>Day/Night Mode Toggle:</h5>
+              <p>The skyline transforms based on screen width:</p>
+            </li>
+            <li>
+              <h5>Pure HTML & CSS Implementation:</h5>
+              <p>No JavaScript was used—this project relies entirely on media queries and CSS styling to achieve
+                responsiveness.</p>
+            </li>
+            <li>
+              <h5>Learning Outcome:</h5>
+              <p>I deepened my understanding of media queries, layout techniques, and visual storytelling through code.
+              </p>
+            </li>
+          </ul>
+          <h4>Why It Matters: </h4>
+          <p>This project helped me grasp the practical impact of responsive design and how subtle visual changes can
+            significantly improve accessibility and engagement across devices.</p>
+        </div>
+        <div class="icons">
+          <i class="fa-brands fa-html5"></i>
+          <i class="fa-brands fa-css3-alt"></i>
+        </div>
+      </div>
+      <div class="cards" id="orbit">
+        <h3>Moon Orbit Animation - CSS Animation Practice</h3>
+        <div class="overview">
+          <h4>Overview: </h4>
+          <p>This mini project was part of my exploration into CSS animations. I created a simple yet visually engaging
+            animation where a moon orbits around a blue circle representing Earth. The goal was to understand how
+            keyframes and transformations work in CSS.</p>
+        </div>
+        <video src="assets/moon orbit.mp4" loop autoplay muted></video>
+        <div class="features">
+          <h4>Key Features:</h4>
+          <ul>
+            <li>
+              <h5>Orbital Animation:</h5>
+              <p>The moon smoothly circles the Earth using @keyframes and transform: rotate() techniques.</p>
+            </li>
+            <li>
+              <h5>Pure CSS Implementation:</h5>
+              <p>No JavaScript involved—this project showcases the power of CSS alone to create motion and
+                interactivity.</p>
+            </li>
+            <li>
+              <h5>Learning Outcome:</h5>
+              <p>I gained hands-on experience with animation timing, positioning, and the use of transform-origin to
+                simulate orbital motion.</p>
+            </li>
+          </ul>
+          <h4>Why It Matters:</h4>
+          <p>This project helped me build a strong foundation in CSS animations, which are essential for creating
+            interactive and visually appealing web experiences.</p>
+        </div>
+        <div class="icons">
+          <i class="fa-brands fa-html5"></i>
+          <i class="fa-brands fa-css3-alt"></i>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="container cards">
+         <div class="html">
+          <h4>HTML</h4><span id="html-perc">83%</span>
+          <div class="progress-bar"><div class="progress-html"></div></div>
+        </div>
+        <div class="css">
+          <h4>CSS</h4><span id="css-perc">71%</span>
+          <div class="progress-bar"><div class="progress-css"></div></div>
+        </div>
+      </div>
+      <p class="skill-note">I'm currently expanding my skill set by learning JavaScript and diving deeper into full stack development. This includes working with modern frameworks and tools such as React, Node.js, Express, and MongoDB, along with exploring DevOps practices to enhance deployment and scalability.</p>
+    </section>
+  </main>
+  <footer>
+    <section id="contact">
+      <h2>Contact</h2>
+      <address class="cards">
+        <div class="block"><a target="_blank" href="https://www.instagram.com/arsh._.1641?igsh=MXdodDh5ajU1dXllYg=="><i class="fa-brands fa-instagram contact-icons"></i></a>
+        <a target="_blank" href="https://www.linkedin.com/in/arsh-singh-481aa732a"><i
+            class="fa-brands fa-linkedin contact-icons"></i></a></div>
+            <p class="mail">Or Contact me at arshsingh2708@gmail.com</p>
+            <p>Let's connect and build something amazing together! 🚀</p>
+            <p class="pune">Based in Pune, India • Always open to new opportunities</p>
+      </address>
+    </section>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,678 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+    --background-grad:linear-gradient(160deg, #1c2b50 0%, #2a3b65 20%, #0f1c39 40%, #030c1f 70%);
+    --background-col:#030c1f;
+    --nav-back:rgba(0,0,0,0.6);
+    --button-hover:rgba(162, 155, 254, 0.5);
+    
+    --pink:rgb(217, 2, 255);
+    --blue:rgb(2, 162, 255);
+    --red:rgb(255, 2, 133);
+    --green:rgb(2, 255, 19);
+    --cgpa-button:rgba(2, 255, 19, 0.218);
+    --score-button:rgba(2, 162, 255, 0.24);
+}
+html, body {
+    overflow-x: hidden;
+}
+*{
+    scroll-behavior:smooth;
+    margin: 0;
+    padding: 0;
+    font-family:'Baloo Bhai 2','Poppins',Arial, sans-serif,sans-serif;
+    font-size: 62.5%;
+    box-sizing: border-box;
+    color:aliceblue;
+}
+
+img,video{
+    width:100px;
+}
+header{
+    background: var(--background-grad);
+    width:100vw;
+    height: 100vh;
+    position: relative;
+}
+
+#welcome-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color:var(--background-col);
+}
+#navbar{
+    position: fixed;
+    top:0;
+    width:100%;
+    padding: 1rem 2rem;
+    background-color: var(--nav-back);
+    backdrop-filter: blur(10px);
+    z-index:999;
+}
+#navbar ul{
+    margin: auto;
+    width:100%;
+    justify-content: center;
+    display: flex;
+    list-style: none;
+    flex-direction: row;
+    gap:2rem
+}
+#navbar ul li{
+    min-width: 40px;
+    margin: 0 10px;
+}
+#navbar ul li a{
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+.underline{
+    position: relative;
+    display: inline-block;
+}
+.underline::before {
+    content: '';
+    position: absolute;
+    height: 2px;
+    width: 0;
+    transition: width 0.3s ease;
+    bottom: -4px;
+    left: 0;
+}
+.underline:hover::before{
+    width:100%;
+}
+#about-nav:hover{
+    color:var(--pink);
+    transform:scale(1.1);
+    transition:all 0.3s ease;
+}
+#project-nav:hover{
+    color:var(--blue);
+    transform:scale(1.1);
+    transition:all 0.3s ease;
+}
+#skills-nav:hover{
+    color:var(--red);
+    transform:scale(1.1);
+    transition:all 0.3s ease;
+}
+#contact-nav:hover{
+    color:var(--green);
+    transform:scale(1.1);
+    transition:all 0.3s ease;
+}
+#project-nav[class="underline"]::before{
+    background-color:var(--blue);
+}
+#about-nav[class="underline"]::before{
+    background-color:var(--pink);
+}
+#skills-nav[class="underline"]::before{
+    background-color:var(--red);
+}
+#contact-nav[class="underline"]::before{
+    background-color:var(--green);
+}
+#welcome h1,#welcome span{
+  font-size: 5rem;
+  font-weight: 700;
+}
+#welcome span{
+    color:var(--pink);
+}
+
+#welcome-subhead span{
+  font-size: 2rem;
+  margin-top: 0.5rem;
+}
+.green{
+    color: var(--green);
+}
+.blue{
+    color: var(--blue);
+}
+.red{
+    color: var(--red);
+}
+#welcome-section>span {
+  font-size: 1.75rem;
+  color: #ffffffaa;
+  margin-top: 1rem;
+}
+#welcome-section button{
+    background:linear-gradient(45deg, var(--pink), var(--blue));
+    font-size: 20px;
+    padding:0.8rem 1.2rem;
+    border: none;
+    border-radius:30px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+#welcome-section button:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0 4px 15px var(--button-hover); 
+    transition: all 0.3s ease;
+}
+#about{
+    display: grid;
+    width: 100%;
+    min-height: 130vh;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "about-me about-me"
+    "pic descrip"
+    "ed ed"
+    "goals goals" ;
+    gap:2rem;
+    padding: 2rem;
+    margin-bottom: 5rem;
+}
+#about h2{
+    grid-area: about-me;
+    font-weight:600;
+    font-size: 5rem;
+    text-align: center;
+    color: var(--pink);
+    place-content: center;
+}
+
+#profile-pic {
+  grid-area: pic;
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: auto;
+  box-shadow: 0 4px 5px rgba(255, 255, 255, 0.2);
+}
+
+
+#shbio {
+  grid-area: descrip;
+  font-size: 2rem;
+  line-height: 1.6;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+  width: 80%;
+}
+
+.cards{
+    font-size: 1.5rem;
+    line-height: 1.6;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.201) ;
+    padding: 2rem;
+    border-radius: 10px;
+    width:60%;
+    height:100%;
+    justify-self: center;
+    align-self: center;
+}
+#eddetails{
+    grid-area: ed;
+
+}
+#eddetails h4{
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin:10px 0;
+}
+#eddetails ul{
+    list-style: none;
+}
+#eddetails li{  
+  background-color: rgba(255, 255, 255, 0.099);
+  border:none;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin:20px;
+  line-height: 1.8rem;
+}
+#eddetails li:hover:first-of-type{
+    box-shadow: 0 4px 15px var(--cgpa-button);
+    transform: scale(1.04);
+    transition: all 0.4s ease-in-out;
+}
+#eddetails li:hover:last-of-type{
+    box-shadow: 0 4px 15px var(--score-button);
+    transform: scale(1.04);
+    transition: all 0.4s ease-in-out;
+}
+#eddetails li span{
+    font-size: 1.5rem;
+
+}
+#about #goals{
+    grid-area: goals;
+}
+#eddetails button{
+    display: block;
+    font-size: 1.2rem;
+    padding:0.2rem 1.5rem;
+    border-radius: 20px;
+}
+#cgpa-button{
+    background-color: var(--cgpa-button);
+    color:var(--green);
+    border: 1px solid var(--green);
+}
+#score-button{
+    font-weight:400;
+    background-color: var(--score-button);
+    color:var(--blue);
+    border: 1px solid var(--blue);
+}
+#eddetails button{
+    margin-top:10px;
+}
+#goals p{
+    font-size: 1.5rem;
+}
+#projects{
+    font-size:5rem;
+    position: relative;
+    top: 0;
+    margin-top: 5rem;
+    text-align: center;
+    color: var(--blue);
+    font-weight: 700;
+}
+#project-section{
+    display: grid;
+    gap:2rem;
+    min-width:100vw;
+    min-height:200vh;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "ultraedit"
+    "city"
+    "moon";
+}
+#ultraedit{
+    grid-area: ultraedit;
+    display: grid;
+    gap:20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "head head"
+    "text ue"
+    "text ue"
+    "icons ue";
+}
+#ultraedit h3{
+    grid-area: head;
+}
+#ultraedit img{
+    grid-area: ue;
+    width: 100%;
+    border-radius: 10px;
+}
+#ultraedit .para{
+    grid-area: text;
+    font-size: 1.5rem;
+    line-height: 2.5rem;
+}
+#ultraedit ul, #ultraedit p, #ultraedit ul li{
+    font-size: 1.5rem;
+}
+.icons{
+    grid-area: icons;
+    padding: 10px;
+}
+.icons i{
+    font-size: 30px;
+}
+.icons i:first-of-type{
+    color:orange;
+}
+.icons i:last-of-type{
+    color:rgb(32, 91, 255);
+}
+#city{
+    grid-area: city;
+    display: grid;
+    gap:20px;
+    grid-template-columns: 1fr 1fr;
+    justify-content:center;
+    grid-template-areas: 
+    "head head"
+    "subhead subhead"
+    "vid vid"
+    "day night"
+    "feat feat"
+    "icons icons"
+    ;
+}
+#city h3{
+    grid-area: head;
+}
+h3{
+     font-size:2rem;
+    font-weight:600;
+}
+h4{
+    font-size:1.8rem;
+    font-weight: 500;
+}
+h5{
+    font-size:1.5rem;
+    font-weight:400;
+}
+.overview{
+    grid-area: subhead;
+}
+#city p,
+#city li,
+#city b,
+strong,
+#city figcaption {
+    font-size: 1.5rem;
+}
+#city video{
+    grid-area: vid;
+    width:80%;
+    margin:auto;
+    border-radius: 10px;
+}
+#day{
+    grid-area: day;
+    width:100%;
+    display: block;
+    margin:auto;
+}
+.cityclass{
+    width:80%;
+    height:60%;
+    border-radius:10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom:20px;
+}
+#night{
+    grid-area: night;
+    display: block;
+    margin:auto;
+}
+#features{
+    grid-area: feat;
+}
+#city[class="icons"]{
+    grid-area: icons;
+}
+#orbit{
+    grid-area: moon;
+    display: grid;
+    gap:20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "head head"
+    "subhead vid"
+    "text vid"
+    "icons vid"
+    ;
+}
+#orbit h3{
+    grid-area: head;
+}
+#orbit .overview{
+    grid-area: subhead;
+}
+#orbit video{
+    grid-area: vid;
+    width:100%;
+    border-radius: 10px;
+}
+#orbit .features{
+    grid-area: text;
+}
+#orbit .icons{
+    grid-area: icons;
+}
+#orbit p,
+#orbit li{
+    font-size: 1.5rem;
+}
+.container{
+    position: relative;
+    margin-bottom: 20px;
+    
+}
+#skills h2{
+    font-size: 4rem;
+    font-weight: 700;
+    color:var(--red);
+    text-align: center;
+}
+.css{
+    margin-top:10px;
+}
+.container span{
+    font-size: 1.5rem;
+    position: absolute;
+    right: 12px;
+}
+#html-perc{
+    top:20px;
+}
+#css-perc{
+    bottom:35px;
+}
+.progress-bar{
+    width:100%;
+    height:10px;
+    background-color: rgba(255, 255, 255, 0.099);
+    border-radius: 20px;
+    position: relative;
+}
+.progress-html{
+    background-color:orange;
+    width: 83%;
+    height:100%;
+    border-radius:20px;
+    position: absolute;
+}
+.progress-css{
+    background-color:rgb(32, 91, 255);
+    width: 71%;
+    height:100%;
+    border-radius:20px;
+    position: absolute;
+}
+
+.skill-note {
+  margin-top: 20px;
+  width:60%;
+  margin: auto;
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.6;
+}
+#contact h2{
+    font-size: 4rem;
+    width: 100%;
+    text-align: center;
+    color: var(--green);
+    font-weight: 700;
+}
+address{
+    width: 60%;
+    height:200px;
+    margin: 20px auto;
+}
+.contact-icons{
+    font-size:3rem;
+}
+.block{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.fa-instagram:hover{
+    scale: 1.1;
+    color:var(--pink);
+    transition: all 0.3s ease;
+}
+.fa-linkedin:hover{
+    scale: 1.1;
+    color:var(--blue);
+    transition: all 0.3s ease;
+}
+.mail, address p, .pune{
+    text-align: center;
+    line-height: 2rem;
+}
+.pune{
+    color:#ffffffaa;
+}
+@media screen and (max-width:768px) {
+    #ultraedit{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "head"
+        "ue"
+        "text"
+        "icons";
+    }
+    #city{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "head"
+        "subhead"
+        "vid"
+        "day"
+        "night"
+        "feat"
+        "icons";
+    }
+    #orbit{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "head"
+        "subhead"
+        "vid"
+        "text"
+        "icons";
+    }
+    #profile-pic {
+  width: 100%;
+  max-width: 200px;
+}
+.cards, .cityclass, .skill-note, address {
+  width: 90%;
+}
+}
+@media screen and (max-width: 480px) {
+  #navbar ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  #about {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "about-me"
+      "pic"
+      "descrip"
+      "ed"
+      "goals";
+    padding: 1rem;
+  }
+
+  #shbio {
+    width: 100%;
+    font-size: 1.6rem;
+    line-height: 1.4;
+  }
+    #ultraedit{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "head"
+        "ue"
+        "text"
+        "icons";
+    }
+    #city{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "head"
+        "subhead"
+        "vid"
+        "day"
+        "night"
+        "feat"
+        "icons";
+    }
+    #orbit{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "head"
+        "subhead"
+        "vid"
+        "text"
+        "icons";
+    }
+    #profile-pic {
+  width: 100%;
+  max-width: 200px;
+}
+  #eddetails li {
+    margin: 10px 0;
+    font-size: 1.4rem;
+  }
+
+  #projects {
+    font-size: 3rem;
+  }
+  h3, h4, h5 {
+    font-size: 1.6rem;
+  }
+
+  .progress-bar {
+    height: 8px;
+  }
+
+  .contact-icons {
+    font-size: 2.2rem;
+  }
+
+  #welcome h1, #welcome span {
+    font-size: 3rem;
+  }
+
+  #welcome-subhead span, #welcome-section > span {
+    font-size: 1.4rem;
+  }
+
+  #welcome-section button {
+    font-size: 1.4rem;
+    padding: 0.6rem 1rem;
+  }
+
+  #project-section {
+    padding: 1rem;
+  }
+  #ultraedit img,
+#orbit video,
+#city video {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+}
+
+
